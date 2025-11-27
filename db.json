@@ -1,0 +1,407 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "categoria": "Aguardientes",
+      "nombre": "Aguardiente Antioqueño 750ml",
+      "descripcion": "Aguardiente anisado emblemático de Antioquia",
+      "precio": 45000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 2,
+      "categoria": "Aguardientes",
+      "nombre": "Aguardiente Tapa Roja 750ml",
+      "descripcion": "Aguardiente tradicional del Tolima",
+      "precio": 42000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 3,
+      "categoria": "Aguardientes",
+      "nombre": "Aguardiente Blanco del Valle 750ml",
+      "descripcion": "Aguardiente del Valle del Cauca",
+      "precio": 43000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 4,
+      "categoria": "Aguardientes",
+      "nombre": "Aguardiente Nectar 750ml",
+      "descripcion": "Aguardiente suave y dulce",
+      "precio": 44000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 5,
+      "categoria": "Aguardientes",
+      "nombre": "Aguardiente Cristal 750ml",
+      "descripcion": "Aguardiente cristalino premium",
+      "precio": 46000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 6,
+      "categoria": "Rones",
+      "nombre": "Ron Medellín Añejo 750ml",
+      "descripcion": "Ron añejo de alta calidad",
+      "precio": 55000,
+      "imagen": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 7,
+      "categoria": "Rones",
+      "nombre": "Ron Viejo de Caldas 750ml",
+      "descripcion": "Ron tradicional de Caldas",
+      "precio": 58000,
+      "imagen": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 8,
+      "categoria": "Rones",
+      "nombre": "Ron Tres Esquinas 750ml",
+      "descripcion": "Ron popular colombiano",
+      "precio": 48000,
+      "imagen": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 9,
+      "categoria": "Rones",
+      "nombre": "Ron Santa Fe 750ml",
+      "descripcion": "Ron suave y versátil",
+      "precio": 50000,
+      "imagen": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 10,
+      "categoria": "Rones",
+      "nombre": "Ron Caldas 750ml",
+      "descripcion": "Ron de la Industria Licorera de Caldas",
+      "precio": 52000,
+      "imagen": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 11,
+      "categoria": "Cervezas",
+      "nombre": "Aguila 330ml",
+      "descripcion": "Cerveza lager colombiana",
+      "precio": 2500,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 100,
+      "disponible": true
+    },
+    {
+      "id": 12,
+      "categoria": "Cervezas",
+      "nombre": "Poker 330ml",
+      "descripcion": "Cerveza lager popular",
+      "precio": 2500,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 100,
+      "disponible": true
+    },
+    {
+      "id": 13,
+      "categoria": "Cervezas",
+      "nombre": "Club Colombia 330ml",
+      "descripcion": "Cerveza premium colombiana",
+      "precio": 3000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 80,
+      "disponible": true
+    },
+    {
+      "id": 14,
+      "categoria": "Cervezas",
+      "nombre": "Corona Extra 330ml",
+      "descripcion": "Cerveza mexicana importada",
+      "precio": 4500,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 60,
+      "disponible": true
+    },
+    {
+      "id": 15,
+      "categoria": "Cervezas",
+      "nombre": "Heineken 330ml",
+      "descripcion": "Cerveza holandesa importada",
+      "precio": 5000,
+      "imagen": "https://images.unsplash.com/photo-1608270586621-1a0d734b3b24?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 16,
+      "categoria": "Vodkas",
+      "nombre": "Smirnoff 750ml",
+      "descripcion": "Vodka ruso premium",
+      "precio": 65000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 40,
+      "disponible": true
+    },
+    {
+      "id": 17,
+      "categoria": "Vodkas",
+      "nombre": "Absolut 750ml",
+      "descripcion": "Vodka sueco de alta calidad",
+      "precio": 70000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 35,
+      "disponible": true
+    },
+    {
+      "id": 18,
+      "categoria": "Vodkas",
+      "nombre": "Grey Goose 750ml",
+      "descripcion": "Vodka francés premium",
+      "precio": 120000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 20,
+      "disponible": true
+    },
+    {
+      "id": 19,
+      "categoria": "Vodkas",
+      "nombre": "Belvedere 750ml",
+      "descripcion": "Vodka polaco de lujo",
+      "precio": 150000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 15,
+      "disponible": true
+    },
+    {
+      "id": 20,
+      "categoria": "Whisky",
+      "nombre": "Old Parr 750ml",
+      "descripcion": "Whisky escocés añejo",
+      "precio": 85000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 25,
+      "disponible": true
+    },
+    {
+      "id": 21,
+      "categoria": "Whisky",
+      "nombre": "Buchanans 750ml",
+      "descripcion": "Whisky escocés",
+      "precio": 90000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 25,
+      "disponible": true
+    },
+    {
+      "id": 22,
+      "categoria": "Whisky",
+      "nombre": "Johnnie Walker Red Label 750ml",
+      "descripcion": "Whisky escocés popular",
+      "precio": 95000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 23,
+      "categoria": "Whisky",
+      "nombre": "Jack Daniels 750ml",
+      "descripcion": "Whisky americano",
+      "precio": 110000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 20,
+      "disponible": true
+    },
+    {
+      "id": 24,
+      "categoria": "Whisky",
+      "nombre": "Chivas Regal 750ml",
+      "descripcion": "Whisky escocés premium",
+      "precio": 130000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 18,
+      "disponible": true
+    },
+    {
+      "id": 25,
+      "categoria": "Ginebra",
+      "nombre": "Bombay Sapphire 750ml",
+      "descripcion": "Ginebra inglesa premium",
+      "precio": 80000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 26,
+      "categoria": "Ginebra",
+      "nombre": "Tanqueray 750ml",
+      "descripcion": "Ginebra inglesa",
+      "precio": 75000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 27,
+      "categoria": "Ginebra",
+      "nombre": "Beefeater 750ml",
+      "descripcion": "Ginebra londinense",
+      "precio": 70000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 35,
+      "disponible": true
+    },
+    {
+      "id": 28,
+      "categoria": "Tequila",
+      "nombre": "Jose Cuervo 750ml",
+      "descripcion": "Tequila mexicano tradicional",
+      "precio": 75000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 29,
+      "categoria": "Tequila",
+      "nombre": "Patrón 750ml",
+      "descripcion": "Tequila mexicano premium",
+      "precio": 140000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 15,
+      "disponible": true
+    },
+    {
+      "id": 30,
+      "categoria": "Tequila",
+      "nombre": "Don Julio 750ml",
+      "descripcion": "Tequila mexicano de alta gama",
+      "precio": 160000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 12,
+      "disponible": true
+    },
+    {
+      "id": 31,
+      "categoria": "Vinos",
+      "nombre": "Vino Tinto Reserva 750ml",
+      "descripcion": "Vino tinto chileno",
+      "precio": 35000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 32,
+      "categoria": "Vinos",
+      "nombre": "Vino Blanco Sauvignon 750ml",
+      "descripcion": "Vino blanco chileno",
+      "precio": 32000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 33,
+      "categoria": "Vinos",
+      "nombre": "Vino Espumante 750ml",
+      "descripcion": "Vino espumante para celebraciones",
+      "precio": 45000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 40,
+      "disponible": true
+    },
+    {
+      "id": 34,
+      "categoria": "Combos",
+      "nombre": "Combo Aguardiente + Gaseosa",
+      "descripcion": "Aguardiente 750ml + Gaseosa 1.5L",
+      "precio": 50000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 30,
+      "disponible": true
+    },
+    {
+      "id": 35,
+      "categoria": "Combos",
+      "nombre": "Combo Ron + Coca Cola",
+      "descripcion": "Ron 750ml + Coca Cola 1.5L",
+      "precio": 60000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 25,
+      "disponible": true
+    },
+    {
+      "id": 36,
+      "categoria": "Combos",
+      "nombre": "Combo Cerveza x6",
+      "descripcion": "6 cervezas de 330ml",
+      "precio": 15000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 50,
+      "disponible": true
+    },
+    {
+      "id": 37,
+      "categoria": "Mezcladores",
+      "nombre": "Coca Cola 1.5L",
+      "descripcion": "Gaseosa cola",
+      "precio": 3500,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 100,
+      "disponible": true
+    },
+    {
+      "id": 38,
+      "categoria": "Mezcladores",
+      "nombre": "Sprite 1.5L",
+      "descripcion": "Gaseosa limón",
+      "precio": 3500,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 100,
+      "disponible": true
+    },
+    {
+      "id": 39,
+      "categoria": "Mezcladores",
+      "nombre": "Agua con Gas 500ml",
+      "descripcion": "Agua carbonatada",
+      "precio": 2000,
+      "imagen": "https://images.unsplash.com/photo-1606914469633-bd39206ea739?w=400&h=400&fit=crop",
+      "stock": 80,
+      "disponible": true
+    }
+  ],
+  "categorias": [
+    "Aguardientes",
+    "Rones",
+    "Cervezas",
+    "Vodkas",
+    "Whisky",
+    "Ginebra",
+    "Tequila",
+    "Vinos",
+    "Combos",
+    "Mezcladores"
+  ]
+}
+
